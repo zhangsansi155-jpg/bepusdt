@@ -1,6 +1,8 @@
 {
   "pageTitle": "Checkout",
   "brandName": "Checkout",
+  "orderAmountLabel": "Amount due",
+  "payAmountLabel": "Transfer amount",
   "helpTitle": "Support",
   "feeNotice": "Please pay the exact amount shown",
   "timerLabel": "Expires in",
